@@ -1,6 +1,6 @@
 ---
 name: gm-arxiv-daily
-description: Read the day's arXiv mailing in astro-ph.CO and hep-ph (new submissions and cross-lists) and pick the papers Gabriele Montefalcone should read — a top list of at most 5, never padded, plus up to 5 "also interesting" (more only when a paper ties directly to their own research) and at most one wildcard, each with a one-line reason. Ranking follows Gabriele's interest profile, built from ~935 papers they saved since Dec 2023, their INSPIRE papers, and interviews. Use whenever Gabriele asks for today's arXiv, the daily papers, the morning digest, "what's on arXiv", "anything good today", to rank or triage an arXiv listing (live or a saved listing JSON), or when a scheduled routine runs the daily arXiv email. Also use to backtest the ranking on a past mailing.
+description: Read the day's arXiv mailing in astro-ph.CO and hep-ph (new submissions and cross-lists) and pick the papers Gabriele Montefalcone should read — a top list of at most 5, never padded, plus up to 5 "also interesting" (8 on mailings over 80 papers; more only when a paper ties directly to their own research) and at most one wildcard, each with a one-line reason. Ranking follows Gabriele's interest profile, built from ~935 papers they saved since Dec 2023, their INSPIRE papers, and interviews. Use whenever Gabriele asks for today's arXiv, the daily papers, the morning digest, "what's on arXiv", "anything good today", to rank or triage an arXiv listing (live or a saved listing JSON), or when a scheduled routine runs the daily arXiv email. Also use to backtest the ranking on a past mailing.
 ---
 
 # Gabriele's daily arXiv ranking
@@ -39,8 +39,9 @@ chose 2-5 top papers and never padded. A short list on a quiet day is the correc
    "would Gabriele open this PDF today?". Releases always go in. Aim for ~3 cosmology : 2 particle
    phenomenology when candidates are comparably strong. Never put non-warm inflation
    model-building in the top list.
-4. **Pick the also list** (up to 5, the wildcard included) from what remains in Tier 1 and
-   Tier 2, best first. Go beyond 5 only for papers tied directly to a `1a` topic. At most one of
+4. **Pick the also list** (up to 5, the wildcard included; up to 8 when the listing has more
+   than 80 papers, as after a holiday) from what remains in Tier 1 and Tier 2, best first. The
+   top list stays at 5. Go beyond the cap only for papers tied directly to a `1a` topic. At most one of
    the 5 may be a wildcard: a paper outside the profile that is unusual or broadly striking; set
    `"wildcard": true` and put it last. Incremental Tier-2/3 papers do not need to fill the list.
 5. **Write reasons** of one sentence each, specific to the paper: what it does and why it matters

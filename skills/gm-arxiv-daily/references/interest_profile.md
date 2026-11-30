@@ -1,4 +1,4 @@
-# Gabriele's arXiv interest profile (v2, 2026-11-23)
+# Gabriele's arXiv interest profile (v2.1, 2026-11-30)
 
 Reader: Gabriele Montefalcone, cosmologist / astroparticle theorist (UW-Madison). Built from 935
 papers Gabriele saved between Dec 2023 and Sep 2026, their 23 INSPIRE papers, 37,422 papers
@@ -35,6 +35,10 @@ list by hand they chose 2-5 papers per day, never padding.
 - CMB experiment results: ACT DR6, SPT-3G, Simons Observatory; lensing, birefringence, kSZ / tSZ,
   patchy screening, velocity reconstruction, cross-correlations.
 - **Gravitational-wave cosmology**: dark / standard sirens, GW cosmography, H0 from GWs.
+- **DM-baryon scattering (interacting DM)**: DM-proton / DM-nucleon cross-section limits from
+  the CMB, Lyman-alpha, 21 cm, Milky Way satellites, JWST and N-body; cosmic-ray up-scattering
+  and boosted DM, and cosmic-ray-DM scattering signals (gamma rays, neutrinos). The
+  V. Gluscevic line; ~13 saves, often hep-ph primaries whose relevance is only in the abstract.
 
 ### Always in the top list
 - Major collaboration data releases or key-result papers (DESI, ACT, SPT, SO, Planck legacy,
@@ -78,7 +82,8 @@ F. Qu, M. Ivanov.
    day show 2-3. Test: "would Gabriele open this PDF today?"
 2. **Balance**: across the top list aim for about 3 cosmology : 2 particle phenomenology when
    candidates of comparable strength exist. Do not force it.
-3. **Also list: up to 5**, from the remaining Tier 1 and Tier 2. It may exceed 5 only for papers
+3. **Also list: up to 5** (up to 8 when the mailing has more than 80 papers, e.g. after a
+   holiday), from the remaining Tier 1 and Tier 2. It may exceed that only for papers
    with a direct connection to a Tier-1a topic (testing, extending, or competing with Gabriele's
    own work).
 4. **One wildcard** at most, counted within the also list's 5: a paper outside the profile that is unusual or

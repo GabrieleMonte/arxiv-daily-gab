@@ -13,7 +13,10 @@ Work under `/home/user/work` (Gmail attachments by file reference only work for 
 1. **Start the toolchain early** (in the background, right after cloning, so it overlaps with
    ranking; ~4 min). `texlive-science` provides accents.sty and `cm-super` the scalable fonts
    microtype needs; `python3 -m pip` installs for the same python3 that runs skim.py:
-   `(sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended texlive-science cm-super latexmk && python3 -m pip install -q -r <repo>/arxiv_skimmer/requirements.txt) > /home/user/work/toolchain.log 2>&1 &`
+   archive.ubuntu.com sometimes returns 503/504; `apt-get update` still exits 0 then, and the
+   install fails. In that case the command switches the sources to the kernel.org mirror and
+   tries once more:
+   `(PKGS="texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended texlive-science cm-super latexmk"; inst() { sudo apt-get update -qq; sudo apt-get install -y -qq --no-install-recommends $PKGS; }; inst || { echo "retrying on mirrors.edge.kernel.org"; sudo sed -i -E 's#https?://(archive|security)\.ubuntu\.com/ubuntu#http://mirrors.edge.kernel.org/ubuntu#g' /etc/apt/sources.list /etc/apt/sources.list.d/*.sources 2>/dev/null; inst; } && python3 -m pip install -q -r <repo>/arxiv_skimmer/requirements.txt) > /home/user/work/toolchain.log 2>&1 &`
 2. **Prepare** (after ranking; wait for step 1 to finish, check `toolchain.log` for errors):
    `cd <repo>/arxiv_skimmer && python3 skim.py --ids <top ids> --prepare /home/user/work/read --cache /home/user/work/cache`
    This writes one `<id>.prompt.md` per paper and `manifest.json`.
